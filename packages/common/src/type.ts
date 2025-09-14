@@ -9,7 +9,7 @@ export const  CreateUserSchema = z.object({
 
 export const signinSchema= z.object({
     email: z.string().email("Invalid email address"),
-        password: z.string().min(5,"Password must be at least 5 characters"),
+    password: z.string().min(5,"Password must be at least 5 characters"),
 
 })
 
